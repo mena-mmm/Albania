@@ -1,0 +1,31 @@
+
+/*ol{
+    list-style-type: lower-roman;
+    background: #ffeeee;
+    padding: 15px;
+}
+    ol li {
+        background: #ffe5e5;
+        padding: 10px;
+        margin-left: 30px;
+
+    }
+
+    ul{
+        list-style-type: none;
+        padding: 0;
+        border: 2px solid black;
+    }
+    ul li{
+        padding: 8px 16px;
+        border-bottom: 1px solid blue;
+    }*/
+
+    ul{ 
+        border-left: 5px solid greenyellow;
+        background-color: #f1f1f1; 
+        list-style-type: none;
+        padding: 15px 15px;
+        font-size: 20px;
+    }
+  
